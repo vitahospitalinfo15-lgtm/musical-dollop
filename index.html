@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شفاخانهٔ ویتا | Vita Hospital</title>
+<meta name="claude:search" content="Website for Vita Hospital in Dari, Pashto and English, with departments, visit information and an appointment request form. Teal, green and gold design based on the hospital logo.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600;700&family=Vazirmatn:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf7;--ink:#14414b;--text:#2c4348;--teal:#11606a;--green:#3a9468;--gold:#b89552;--line:#e2dccb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d2429;--ink:#f1ead8;--text:#cfdcda;--line:#29474d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d2429;--ink:#f1ead8;--text:#cfdcda;--line:#29474d;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.9 Vazirmatn,Tahoma,sans-serif}
+h1,h2,h3{font-family:"Noto Naskh Arabic",Vazirmatn,serif;color:var(--ink);line-height:1.5;margin:0 0 .6rem}
+h1{font-size:clamp(2.1rem,7vw,3.6rem)}h2{font-size:1.9rem}h3{font-size:1.3rem}
+.w{max-width:1000px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.bar{display:flex;align-items:center;gap:10px;padding-block:8px;flex-wrap:wrap}
+.bar img{width:40px;border-radius:50%}.bar b{color:var(--ink);margin-inline-end:auto}
+.bar button{font:inherit;font-size:.85rem;background:none;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:0 12px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--teal);color:#fff}
+nav{display:flex;gap:20px;width:100%;font-size:.95rem}nav a{color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding-block:48px}
+.hero figure{margin:0;background:#fafaf7;border-radius:999px 999px 16px 16px;border:2px solid var(--gold);padding:40px 30px 20px}
+img{max-width:100%;display:block;margin:auto}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:0;border-radius:8px;padding:10px 24px;font:600 1rem Vazirmatn,Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+section{padding-block:36px;border-top:1px solid var(--line)}
+.deps{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.deps div{border-bottom:1px solid var(--line);padding-block:18px}.deps h3:before{content:"❖ ";color:var(--gold)}.deps p{margin:0}
+form{display:grid;gap:12px;max-width:520px}label{display:grid;color:var(--ink)}
+input,select,textarea{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--text);width:100%}
+option{background:var(--bg)}#msg{color:var(--green);font-weight:600;min-height:1.5em}
+footer{background:#10454e;color:#eee6d0;padding-block:28px;border-top:4px solid var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:700px){.hero,.deps{grid-template-columns:1fr}.hero figure{order:-1;max-width:270px;margin:auto}}
+nav{overflow-x:auto;white-space:nowrap}header select{width:auto;padding:0 8px;font-size:.85rem}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.cards a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--gold);padding-bottom:8px}
+.cards img,#branch img{width:100%;height:auto;border-radius:12px}.cards b{display:block}small{color:var(--green);display:block}
+#branch{margin-top:28px}.em{border-inline-start:5px solid #b3362c;padding-inline-start:16px}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="w bar"><img src="logo.jpg" alt=""><b data-t="name"></b>
+<select id="top" aria-label="Country"></select><button data-l="fa">دری</button><button data-l="ps">پښتو</button><button data-l="en">EN</button>
+<nav><a href="#home" data-t="home"></a><a href="#about" data-t="about"></a><a href="#branches" data-t="br"></a><a href="#deps" data-t="deps"></a><a href="#doctors" data-t="doc"></a><a href="#services" data-t="sv"></a><a href="#emergency" data-t="em"></a><a href="#book" data-t="book"></a><a href="#contact" data-t="contact"></a></nav></div></header>
+<main class="w">
+<div class="hero" id="home"><div><h1 data-t="h"></h1><p data-t="sub"></p><p><b data-t="hours"></b></p><a class="btn" href="#book" data-t="book"></a></div><figure><img src="logo.jpg" alt="Vita Hospital"></figure></div>
+<section id="about"><h2 data-t="about"></h2><p data-t="aboutText"></p></section>
+<section id="branches"><h2 data-t="br"></h2><p data-t="illus"></p><div class="cards" id="cards"></div><div id="branch" aria-live="polite"></div></section>
+<section id="deps"><h2 data-t="deps"></h2><small data-t="prop"></small><div class="deps" id="list"></div></section>
+<section id="doctors"><h2 data-t="doc"></h2><p data-t="docText"></p></section>
+<section id="services"><h2 data-t="sv"></h2><small data-t="prop"></small><p data-t="svText"></p></section>
+<section id="emergency"><div class="em"><h2 data-t="em"></h2><p data-t="emText"></p></div></section>
+<section id="book"><h2 data-t="book"></h2><p data-t="bookNote"></p>
+<form id="f"><label><span data-t="co"></span><select name="c" id="co"></select></label><label><span data-t="fn"></span><input name="n" required></label><label><span data-t="ph"></span><input name="p" type="tel" required dir="ltr"></label><label><span data-t="dp"></span><select name="d" id="sel"></select></label><label><span data-t="nt"></span><textarea name="m" rows="3"></textarea></label><button class="btn" data-t="send"></button><div id="msg" role="status"></div></form></section>
+</main>
+<footer id="contact"><div class="w"><h2 style="color:inherit" data-t="contact"></h2><div id="info"></div><p>شفاخانهٔ ویتا · ویتا روغتون · Vita Hospital © 2026</p></div></footer>
+<script>
+/* معلومات تماس را اینجا وارد کنید */
+const C={af:{phone:"",whatsapp:"",address:""},pk:{phone:"",whatsapp:"",address:""},ir:{phone:"",whatsapp:"",address:""},ru:{phone:"",whatsapp:"",address:""}};
+const N={fa:["افغانستان","پاکستان","ایران","روسیه"],ps:["افغانستان","پاکستان","ایران","روسیه"],en:["Afghanistan","Pakistan","Iran","Russia"]},K=["af","pk","ir","ru"];
+const X={
+fa:{home:"خانه",br:"شعبه‌های بین‌المللی",doc:"داکتران",sv:"خدمات طبی",em:"عاجل",co:"کشور",hours:"ساعات کاری: ۲۴ ساعت، ۷ روز هفته",illus:"تصاویر ساختمان‌ها نمایشی است.",prop:"فهرست پیشنهادی؛ تأیید هر شعبه به‌زودی.",docText:"معلومات داکتران به‌زودی اعلام می‌شود.",svText:"خدمات سراپا، بستر، عاجل، تشخیصیه و دواخانه.",emText:"ساعات کاری ۲۴/۷ است، اما معلومات شعبه‌ها هنوز تأیید نشده است. در حالت عاجل منتظر این ویب‌سایت نمانید و به نزدیک‌ترین شفاخانهٔ فعال مراجعه کنید.",br_soon:"معلومات این شعبه به‌زودی"},
+ps:{home:"کور",br:"نړیوالې څانګې",doc:"ډاکټران",sv:"طبي خدمتونه",em:"بېړنی",co:"هېواد",hours:"کاري وخت: ۲۴ ساعته، د اونۍ ۷ ورځې",illus:"د ودانیو انځورونه نمایشي دي.",prop:"وړاندیز شوی لېست؛ د هرې څانګې تایید به ژر وشي.",docText:"د ډاکټرانو معلومات به ژر اعلان شي.",svText:"سراپا، بستر، بېړني، تشخیصیه او درملتون خدمتونه.",emText:"کاري وخت ۲۴/۷ دی، خو د څانګو معلومات لا تایید شوي نه دي. په بېړني حالت کې دې وېبپاڼې ته انتظار مه کوئ، نږدې فعال روغتون ته ولاړ شئ.",br_soon:"د دې څانګې معلومات به ژر راشي"},
+en:{home:"Home",br:"International branches",doc:"Doctors",sv:"Medical services",em:"Emergency",co:"Country",hours:"Working hours: 24 hours a day, 7 days a week",illus:"Building images are illustrative.",prop:"Proposed list; confirmation for each branch coming soon.",docText:"Doctor information is coming soon.",svText:"Outpatient, inpatient, emergency, diagnostic and pharmacy services.",emText:"Hours are 24/7, but branch details are not yet confirmed. In an emergency, do not rely on this website: go to the nearest operating hospital.",br_soon:"Branch information coming soon"}};
+const T={
+fa:{name:"شفاخانهٔ ویتا",about:"دربارهٔ ما",deps:"بخش‌ها",book:"درخواست نوبت",contact:"تماس",h:"صحت شما، مسئولیت ما",sub:"شفاخانهٔ ویتا؛ مراقبت صحی با احترام، دقت و دلسوزی برای شما و خانواده‌تان.",aboutText:"هدف ما ارائهٔ خدمات صحی باکیفیت در محیطی پاک و آرام است. با هر مریض با احترام برخورد می‌کنیم، حریم خصوصی او را حفظ می‌کنیم و تشخیص و تداوی را به زبان ساده توضیح می‌دهیم.",bookNote:"فورم را پر کنید تا درخواست شما از طریق واتساپ فرستاده شود. در حالت عاجل، منتظر نمانید و فوراً به نزدیک‌ترین شفاخانه مراجعه کنید.",fn:"نام",ph:"شمارهٔ تلفون",dp:"بخش",nt:"توضیحات",send:"ارسال از طریق واتساپ",no:"ثبت آنلاین نوبت هنوز فعال نشده است. درخواست شما ارسال نشد.",phone:"تلفون",address:"آدرس",soon:"به‌زودی اعلام می‌شود",
+d:[["داخله","معاینه و تداوی امراض داخلی بزرگسالان."],["جراحی","مشوره و عملیات جراحی."],["نسایی و ولادی","مراقبت دوران بارداری، ولادت و صحت زنان."],["اطفال","معاینه و تداوی نوزادان و کودکان."],["لابراتوار","آزمایش‌های خون و سایر معاینات."],["دواخانه","تهیهٔ دوا طبق نسخهٔ داکتر."]]},
+ps:{name:"ویتا روغتون",about:"زموږ په اړه",deps:"څانګې",book:"د وخت غوښتنه",contact:"اړیکه",h:"ستاسو روغتیا، زموږ مسؤلیت",sub:"ویتا روغتون؛ ستاسو او ستاسو د کورنۍ لپاره په درناوي، دقت او زړه سوي روغتیايي پاملرنه.",aboutText:"زموږ موخه په پاک او ارام چاپېریال کې باکیفیته روغتیايي خدمتونه وړاندې کول دي. د هر ناروغ درناوی کوو، محرمیت یې ساتو او تشخیص او درملنه په ساده ژبه تشریح کوو.",bookNote:"فورمه ډکه کړئ چې غوښتنه مو د واټساپ له لارې ولېږل شي. په بېړني حالت کې انتظار مه کوئ او سمدستي نږدې روغتون ته ولاړ شئ.",fn:"نوم",ph:"د تلیفون شمېره",dp:"څانګه",nt:"تشریح",send:"د واټساپ له لارې ولېږئ",no:"آنلاین غوښتنه لا فعاله نه ده. ستاسو غوښتنه ونه لېږل شوه.",phone:"تلیفون",address:"پته",soon:"ژر به اعلان شي",
+d:[["داخله","د لویانو د داخلي ناروغیو درملنه."],["جراحي","جراحي مشوره او عملیات."],["ښځینه او ولادي","د امیندوارۍ، ولادت او ښځو روغتیا."],["ماشومان","د نویو زیږېدلو او ماشومانو درملنه."],["لابراتوار","د وینې او نورې معاینې."],["درملتون","د ډاکټر د نسخې سره سم درمل."]]},
+en:{name:"Vita Hospital",about:"About",deps:"Departments",book:"Request a visit",contact:"Contact",h:"Your health, our responsibility",sub:"Vita Hospital provides careful, respectful care for you and your family.",aboutText:"We aim to provide quality care in a clean, calm setting. We treat every patient with respect, protect their privacy and explain diagnosis and treatment in plain language.",bookNote:"Fill in the form to send your request on WhatsApp. In an emergency, do not wait: go to the nearest hospital now.",fn:"Name",ph:"Phone number",dp:"Department",nt:"Details",send:"Send on WhatsApp",no:"Online requests are not active yet. Your request was not sent.",phone:"Phone",address:"Address",soon:"To be announced",
+d:[["Internal medicine","Diagnosis and treatment for adults."],["Surgery","Surgical consultation and operations."],["Obstetrics & gynaecology","Pregnancy, birth and women’s health."],["Paediatrics","Care for newborns and children."],["Laboratory","Blood tests and other investigations."],["Pharmacy","Medicines as prescribed by your doctor."]]}};
+let L="fa",B="af";const $=id=>document.getElementById(id);
+function set(l){L=l;const t=Object.assign(T[l],X[l]),r=document.documentElement;r.lang=l;r.dir=l=="en"?"ltr":"rtl";
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==l));
+$("list").innerHTML=t.d.map(d=>`<div><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join("");
+$("sel").innerHTML=t.d.map(d=>`<option>${d[0]}</option>`).join("");
+const o=K.map((k,i)=>`<option value="${k}">${N[l][i]}</option>`).join("");$("top").innerHTML=$("co").innerHTML=o;
+$("cards").innerHTML=K.map((k,i)=>`<a href="#branch-${k}"><img src="${k}.jpg" alt="" loading="lazy"><b>${N[l][i]}</b><small>${t.br_soon}</small></a>`).join("");country(B)}
+function country(k){B=k;const t=T[L],n=N[L][K.indexOf(k)],c=C[k],v=x=>x||t.soon;$("top").value=$("co").value=k;
+const d=`<p>${t.phone}: <bdi>${v(c.phone)}</bdi><br>${t.address}: ${v(c.address)}</p>`;
+$("branch").innerHTML=`<h3>${t.name} – ${n}</h3><img src="${k}.jpg" alt="${n}"><small>${t.br_soon}</small>${d}<p>${t.doc}: ${t.soon}</p><a class="btn" href="#book">${t.book}</a>`;
+$("info").innerHTML=`<h3 style="color:inherit">${n}</h3>${d}`;$("msg").textContent=""}
+const go=k=>{country(k);location.hash="branch-"+k;$("branch").scrollIntoView()};
+const route=()=>{const k=location.hash.slice(8);if(location.hash.startsWith("#branch-")&&K.includes(k)){country(k);$("branch").scrollIntoView()}};
+$("top").onchange=e=>go(e.target.value);$("co").onchange=e=>country(e.target.value);onhashchange=route;
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>set(b.dataset.l));
+$("f").onsubmit=e=>{e.preventDefault();const t=T[L],v=new FormData(e.target);
+const w=C[B].whatsapp;if(!w){$("msg").textContent=t.no;return}
+window.open(`https://wa.me/${w}?text=`+encodeURIComponent([t.co+": "+N[L][K.indexOf(B)],t.fn+": "+v.get("n"),t.ph+": "+v.get("p"),t.dp+": "+v.get("d"),v.get("m")].join("\n")),"_blank")};
+set("fa");route();
+</script>
+</body></html>
